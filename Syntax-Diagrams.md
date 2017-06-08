@@ -106,9 +106,6 @@
 ![Enumeration Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/enumType.png)
 
 #### enumTypeToExtent ####
-![Enumeration Type Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/enumTypeIdent.png)
-
-#### enumTypeToExtent ####
 ![Enumeration Type To Extend](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/enumTypeToExtent.png)
 
 #### setType ####
