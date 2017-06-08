@@ -190,7 +190,7 @@
 ![Default Argument](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/defaultArg.png)
 
 #### constExprOrConstArgFuncCall ####
-![Constant Expression Or Constant Argument Function Call](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constExprOrConstArgFuncCall)
+![Constant Expression Or Constant Argument Function Call](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constExprOrConstArgFuncCall.png)
 
 #### procedureSignature ####
 ![Procedure Signature](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/procedureSignature.png)
