@@ -198,8 +198,8 @@
 #### formalParams ####
 ![Formal Parameters](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/formalParams.png)
 
-#### attribFormalParams ####
-![Attributed Formal Parameters](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/attribFormalParams.png)
+#### attributedFormalParams ####
+![Attributed Formal Parameters](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/attributedFormalParams.png)
 
 #### allocatingFormalParams ####
 ![Allocating Formal Parameters](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/allocatingFormalParams.png)
