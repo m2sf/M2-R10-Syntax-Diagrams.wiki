@@ -132,10 +132,6 @@
 #### defaultList ####
 ![Default List](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/defaultList.png)
 
-#### variantRecordType ####
-![Variant Record Type](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/variantRecordType.png)
-<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
-
 #### fieldList ####
 ![Field List](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/fieldList.png)
 
