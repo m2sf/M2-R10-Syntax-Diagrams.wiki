@@ -120,8 +120,8 @@
 #### recordType ####
 ![Record Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/recordType.png)
 
-#### recTypeToExtent ####
-![Record Type To Extend](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/recTypeToExtent.png)
+#### recTypeToExtend ####
+![Record Type To Extend](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/recTypeToExtend.png)
 
 #### defaultList ####
 ![Default List](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/defaultList.png)
