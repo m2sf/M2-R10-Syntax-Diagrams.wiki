@@ -48,6 +48,9 @@
 #### constDefinition ####
 ![Constant Definition](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constDefinition.png)
 
+#### constDefProlog ####
+![Constant Definition Prolog](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constDefProlog.png)
+
 #### constExpression ####
 ![Constant Expression](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constExpression.png)
 
