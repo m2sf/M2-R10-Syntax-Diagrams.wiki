@@ -424,7 +424,6 @@
 
 #### NumberLiteral ####
 ![Number Literal](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/NumberLiteral.png)
-<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### DecimalNumberTail ####
 ![Decimal Number Tail](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/DecimalNumberTail.png)
