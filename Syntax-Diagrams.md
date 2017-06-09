@@ -191,7 +191,7 @@
 
 #### variadicFormalParams ####
 ![Variadic Formal Parameters](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicFormalParams.png)
-<br>&nbsp;<sup>**&bigtriangleup; Syntax for Modula-2 calling convention**</sup>
+<br>&nbsp;<sup>**&bigtriangleup; Syntax for Modula-2 calling convention, default**</sup>
 
 #### varArgDescriptor ####
 ![Variadic Argument Descriptor](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/varArgDescriptor.png)
