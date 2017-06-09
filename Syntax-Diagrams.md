@@ -6,9 +6,7 @@
 #### definitionModule ####
 ![Definition Module](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/definitionModule.png)
 
-#### moduleIdent ####
-#### blueprintIdent ####
-#### typeToExtend ####
+#### moduleIdent, blueprintIdent, typeToExtend ####
 ![Module Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/moduleIdent.png)
 
 #### blueprintToObey ####
@@ -29,14 +27,8 @@
 #### substitution ####
 ![Substitution](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/substitution.png)
 
-#### libIdent ####
+#### libIdent, template, placeholder ####
 ![Library Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libIdent.png)
-
-#### template ####
-![Template](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libIdent.png)
-
-#### placeholder ####
-![Placeholder](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libIdent.png)
 
 #### replacement ####
 ![Replacement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/replacement.png)
