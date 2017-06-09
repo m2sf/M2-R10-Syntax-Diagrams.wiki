@@ -6,7 +6,9 @@
 #### definitionModule ####
 ![Definition Module](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/definitionModule.png)
 
-#### moduleIdent, blueprintIdent, typeToExtend ####
+#### moduleIdent ####
+#### blueprintIdent ####
+#### typeToExtend ####
 ![Module Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/moduleIdent.png)
 
 #### blueprintToObey ####
