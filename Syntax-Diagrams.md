@@ -159,12 +159,6 @@
 #### reqNumOfArgs ####
 ![Required Number of Arguments](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/reqNumOfArgs.png)
 
-#### terminator ####
-![List Terminator](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/terminator.png)
-
-#### constQualident ####
-![Constant Qualified Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constQualident.png)
-
 #### variadicFormalType ####
 ![Variadic Formal Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicFormalType.png)
 
@@ -197,9 +191,26 @@
 
 #### variadicFormalParams ####
 ![Variadic Formal Parameters](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicFormalParams.png)
+<br>&nbsp;<sup>**&bigtriangleup; Syntax for Modula-2 calling convention**</sup>
 
-#### componentParams ####
-![Component Parameters](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/componentParam.png)
+#### varArgDescriptor ####
+![Variadic Argument Descriptor](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/varArgDescriptor.png)
+
+#### varArgComponent ####
+![Variadic Argument Component](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/varArgComponent.png)
+
+#### variadicFormalParams (C-FFI) ####
+![Variadic Formal Parameters](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicFormalParamsCFFI.png)
+<br>&nbsp;<sup>**&bigtriangleup; Syntax for C calling convention, with pragma <*FFI="C"*>**</sup>
+
+#### terminator ####
+![List Terminator](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/terminator.png)
+
+#### constQualident ####
+![Constant Qualified Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constQualident.png)
+
+#### argcRef, fmtStrRef ####
+![Argument Counter Reference](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/argcRef.png)
 
 #### implOrPrgmModule ####
 ![Implementation Module](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/implOrPrgmModule.png)
