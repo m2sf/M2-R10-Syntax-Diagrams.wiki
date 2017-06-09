@@ -174,6 +174,9 @@
 #### procedureHeader ####
 ![Procedure Header](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/procedureHeader.png)
 
+#### procHeaderProlog ####
+![Procedure Header Prolog](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/procHeaderProlog.png)
+
 #### defaultArg ####
 ![Default Argument](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/defaultArg.png)
 
