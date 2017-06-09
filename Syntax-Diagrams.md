@@ -111,9 +111,6 @@
 #### recTypeToExtend ####
 ![Record Type To Extend](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/recTypeToExtend.png)
 
-#### defaultList ####
-![Default List](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/defaultList.png)
-
 #### fieldList ####
 ![Field List](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/fieldList.png)
 
@@ -195,8 +192,8 @@
 #### variadicFormalParams ####
 ![Variadic Formal Parameters](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicFormalParams.png)
 
-#### componentParam ####
-![Component Parameter](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/componentParam.png)
+#### componentParams ####
+![Component Parameters](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/componentParam.png)
 
 #### implOrPrgmModule ####
 ![Implementation Module](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/implOrPrgmModule.png)
