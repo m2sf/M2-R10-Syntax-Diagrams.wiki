@@ -390,6 +390,138 @@
 #### runtimeExpression ####
 ![Runtime Expression](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/runtimeExpression.png)
 
+#### blueprint ####
+![Blueprint](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/blueprint.png)
+
+#### blueprintIdent, blueprintToRefine, blueprintForTypeToExtend ####
+![Blueprint Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/blueprintIdent.png)
+
+#### typeClassification ####
+![Type Classification](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/typeClassification.png)
+
+#### attributedClassification ####
+![Attributed Classification](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/attributedClassification.png)
+
+#### classificationIdent ####
+![Classification Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/classificationIdent.png)
+
+#### literalCompatibility ####
+![Literal Compatibility](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/literalCompatibility.png)
+
+#### protoLiteral ####
+![Proto Literal](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/protoLiteral.png)
+
+#### protoLiteralIdent ####
+![Proto Literal Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/protoLiteralIdent.png)
+
+#### structuredProtoLiteral ####
+![Structured Proto Literal](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/structuredProtoLiteral.png)
+
+#### reqValueCount ####
+![Required Value Count](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/reqValueCount.png)
+
+#### wholeNumber ####
+![Whole Number](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/wholeNumber.png)
+
+#### builtinOrReferential ####
+![Built-in Or Referential](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/builtinOrReferential.png)
+
+#### constraint ####
+![Constraint](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constraint.png)
+
+#### constraintTerm ####
+![Constraint Term](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constraintTerm.png)
+
+#### bindableEntityOrProperty ####
+![Bindable Entity Or Property](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/bindableEntityOrProperty.png)
+
+#### oneWayDependency ####
+![One-Way Dependency](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/oneWayDependency.png)
+
+#### mutalDependencyOrExclusion ####
+![Mutal Dependency Or Exclusion](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/mutalDependencyOrExclusion.png)
+
+#### termList ####
+![Term List](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/termList.png)
+
+#### classificationOrFlagIdent ####
+![classification Or Flag Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/classificationOrFlagIdent.png)
+
+#### requirement ####
+![Requirement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/requirement.png)
+
+#### condition ####
+![Condition](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/condition.png)
+
+#### boolConstIdent ####
+![Boolean Constant Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/boolConstIdent.png)
+
+#### constRequirement ####
+![Constant Requirement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constRequirement.png)
+
+#### simpleConstRequirement ####
+![Simple Constant Requirement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/simpleConstRequirement.png)
+
+#### typeRequirement ####
+![Type Requirement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/typeRequirement.png)
+
+#### builtinTypeIdent ####
+![Built-in Type Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/builtinTypeIdent.png)
+
+#### propertyToBindTo ####
+![Property To Bind To](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/propertyToBindTo.png)
+
+#### memMgtProperty ####
+![Memory Management Property](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/memMgtProperty.png)
+
+#### collectionProperty ####
+![Collection Property](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/collectionProperty.png)
+
+#### scalarProperty ####
+![Scalar Property](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/scalarProperty.png)
+
+#### procedureRequirement ####
+![Procedure Requirement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/procedureRequirement.png)
+
+#### entityToBindTo ####
+![Entity To Bind To](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/entityToBindTo.png)
+
+#### bindableResWord ####
+![Bindable Reserved Word](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/bindableResWord.png)
+
+#### bindableFor ####
+![Bindable FOR](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/bindableFor.png)
+
+#### forBindingDifferentiator ####
+![FOR Binding Differentiator](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/forBindingDifferentiator.png)
+
+#### bindableOperator ####
+![Bindable Operator](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/bindableOperator.png)
+
+#### unaryMinus ####
+![Unary Minus](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/unaryMinus.png)
+
+#### bindableMacro ####
+![Bindable Macro](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/bindableMacro.png)
+
+#### multiBindableMacro1 ####
+![Multi-Bindable Macro 1](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/multiBindableMacro1.png)
+
+#### bindingDifferentiator1 ####
+![Binding Differentiator 1](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/bindingDifferentiator1.png)
+
+#### multiBindableMacro2 ####
+![Multi-Bindable Macro 2](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/multiBindableMacro2.png)
+
+#### bindingDifferentiator2 ####
+![Binding Differentiator 2](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/bindingDifferentiator2.png)
+
+#### multiBindableMacro3 ####
+![Multi-Bindable Macro 3](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/multiBindableMacro3.png)
+
+#### bindingDifferentiator3 ####
+![Binding Differentiator 3](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/bindingDifferentiator3.png)
+
 ### Terminals ###
 
 #### StdIdent ####
