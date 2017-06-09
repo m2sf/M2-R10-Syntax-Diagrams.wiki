@@ -201,7 +201,8 @@
 
 #### variadicFormalParams (C-FFI) ####
 ![Variadic Formal Parameters](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicFormalParamsCFFI.png)
-<br>&nbsp;<sup>**&bigtriangleup; Syntax for C calling convention, with pragma <*FFI="C"*>**</sup>
+<br>&nbsp;<sup>**&bigtriangleup; Syntax for C calling convention,
+enabled by pragma &lt;&star;FFI="C"&star;&gt;**</sup>
 
 #### terminator ####
 ![List Terminator](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/terminator.png)
