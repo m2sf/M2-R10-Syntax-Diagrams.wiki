@@ -6,17 +6,11 @@
 #### definitionModule ####
 ![Definition Module](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/definitionModule.png)
 
-#### moduleIdent ####
+#### moduleIdent, blueprintIdent, typeToExtend ####
 ![Module Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/moduleIdent.png)
-
-#### blueprintIdent ####
-![Blueprint Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/blueprintIdent.png)
 
 #### blueprintToObey ####
 ![Blueprint To Obey](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/blueprintToObey.png)
-
-#### typeToExtend ####
-![Type To Extend](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/moduleIdent.png)
 
 #### import ####
 ![Import](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/import.png)
