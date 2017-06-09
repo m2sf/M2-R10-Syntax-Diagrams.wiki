@@ -315,11 +315,8 @@
 #### forLoopVariants ####
 ![FOR Loop Variants](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/forLoopVariants.png)
 
-#### accessor ####
+#### accessor, value ####
 ![Accessor](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/accessor.png)
-
-#### value ####
-![Value](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/accessor.png)
 
 #### ascOrDesc ####
 ![Ascender Or Descender](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ascOrDesc.png)
