@@ -273,11 +273,8 @@
 #### memMgtOperation ####
 ![Memory Management Operation](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/memMgtOperation.png)
 
-#### initSize ####
+#### initSize, initValue ####
 ![Initialisation Size](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/initSize.png)
-
-#### initValue ####
-![Initialisation Value](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/initSize.png)
 
 #### updateOrProcCall ####
 ![Update Or Procedure Call](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/updateOrProcCall.png)
