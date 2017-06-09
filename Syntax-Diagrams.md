@@ -410,14 +410,14 @@
 
 ### Terminals ###
 
-#### Ident ####
-![Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/Ident.png)
+#### StdIdent ####
+![Standard Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/StdIdent.png)
 
 #### LetterOrDigit ####
 ![Letter Or Digit](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/LetterOrDigit.png)
 
 #### ForeignIdent ####
-![Foreign Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/foreignIdent.png)
+![Foreign Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ForeignIdent.png)
 
 #### ForeignIdentTail ####
 ![Foreign Identifier Tail](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ForeignIdentTail.png)
