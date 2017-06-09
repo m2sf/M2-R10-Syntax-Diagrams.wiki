@@ -258,20 +258,17 @@
 #### toDoList ####
 ![TO DO List](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/toDoList.png)
 
-#### toDoTask ####
-![TO DO Task](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/toDoTask.png)
-
 #### trackingRef ####
-![Issue Tracking Reference](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/description.png)
+![Tracking Reference](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/trackingRef.png)
 
-#### description ####
-![Description](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/description.png)
+#### taskToDo ####
+![Task To Do](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/taskToDo.png)
 
-#### weight ####
-![Weight](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/estimatedHours.png)
+#### issueId, description ####
+![Issue/Description](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/description.png)
 
-#### estimatedHours ####
-![Estimated Hours](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/estimatedHours.png)
+#### weight, estimatedHours ####
+![Weight/Estimated Hours](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/estimatedHours.png)
 
 #### memMgtOperation ####
 ![Memory Management Operation](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/memMgtOperation.png)
