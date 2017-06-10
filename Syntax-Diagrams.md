@@ -22,13 +22,16 @@
 #### impexLib ####
 ![Import/Re-Export Library](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/impexLib.png)
 
+#### libIdent ####
+![Library Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libIdent.png)
+
 #### reExport ####
 ![Re-Export Tag](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/reExport.png)
 
 #### libGenDirective ####
 ![Library Generation Directive](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libGenDirective2.png)
 
-#### libIdent, template, placeholder ####
+#### template, placeholder ####
 ![Library Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libIdent.png)
 
 #### replacement ####
