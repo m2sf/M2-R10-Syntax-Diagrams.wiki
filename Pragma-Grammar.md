@@ -25,7 +25,7 @@
 ![Value Pragma Symbol](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/valuePragmaSymbol.png)
 
 #### pragmaSymbol ####
-![Pragma Symbol](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/pragmaSymbol.png)
+![Pragma Symbol](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/PragmaSymbol.png)
 
 #### condCompPragma ####
 ![Conditional Compilation Pragma](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/condCompPragma.png)
