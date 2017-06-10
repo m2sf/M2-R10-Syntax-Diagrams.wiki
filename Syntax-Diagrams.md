@@ -645,6 +645,23 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 #### ChevronText ####
 ![Chevron Text](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ChevronText.png)
 
+## Ignore Symbols ##
+
+#### Whitespace ####
+![Whitespace](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Whitespace.png)
+
+#### LineComment ####
+![Line Comment](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/LineComment.png)
+
+#### BlockComment ####
+![Block Comment](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/BlockComment.png)
+
+#### CommentCharacter ####
+![Comment Character](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/CommentCharacter.png)
+
+#### EndOfLine ####
+![End Of Line Marker](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/EndOfLine.png)
+
 ## Pragmas ##
 
 #### pragma ####
