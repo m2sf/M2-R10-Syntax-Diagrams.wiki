@@ -69,6 +69,9 @@
 #### immutableType ####
 ![Immutable Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/immutableType.png)
 
+#### typeIdent ####
+![Type Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/typeIdent.png)
+
 #### subrangeType ####
 ![Subrange Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/subrangeType.png)
 
@@ -83,12 +86,6 @@
 
 #### ordinalOrScalarType ####
 ![Ordinal Or Scalar Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ordinalOrScalarType.png)
-
-#### typeIdent ####
-![Type Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/typeIdent.png)
-
-#### qualident ####
-![Qualified Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/qualident.png)
 
 #### enumType ####
 ![Enumeration Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/enumType.png)
