@@ -331,7 +331,7 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 ![REPEAT Statement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/repeatStatement.png)
 
 #### forStatement ####
-![FOR Statement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/forStatement.png)
+![FOR Statement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/forStatement2.png)
 
 #### forLoopVariants ####
 ![FOR Loop Variants](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/forLoopVariants.png)
