@@ -49,6 +49,9 @@
 #### definition ####
 ![Definition](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/definition.png)
 
+#### typeIdent ####
+![Type Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/typeIdent.png)
+
 #### constDefinition ####
 ![Constant Definition](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constDefinition.png)
 
@@ -69,9 +72,6 @@
 
 #### aliasType ####
 ![Alias Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/aliasType.png)
-
-#### typeIdent ####
-![Type Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/typeIdent.png)
 
 #### derivedType ####
 ![Derived Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/derivedType.png)
