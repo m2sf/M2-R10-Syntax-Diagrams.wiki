@@ -99,12 +99,6 @@
 #### inPragmaExpr ####
 ![In-Pragma Expression](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/inPragmaExpr.png)
 
-#### inPragmaExpr ####
-![In-Pragma Expression](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/inPragmaExpr.png)
-
-#### inPragmaExpr ####
-![In-Pragma Expression](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/inPragmaExpr.png)
-
 #### inPragmaOperL1 ####
 ![In-Pragma Level-1 Operator](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/inPragmaOperL1.png)
 
