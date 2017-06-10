@@ -426,11 +426,23 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 #### protoLiteral ####
 ![Proto Literal](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/protoLiteral.png)
 
-#### protoLiteralIdent ####
-![Proto Literal Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/protoLiteralIdent.png)
+#### simpleProtoLiteral ####
+![Simple Proto Literal](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/simpleProtoLiteral.png)
 
-#### structuredProtoLiteral ####
-![Structured Proto Literal](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/structuredProtoLiteral.png)
+#### compoundProtoLiteral ####
+![Compound Proto Literal](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/compoundProtoLiteral.png)
+
+#### literalComponentList ####
+![Literal Component List](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/literalComponentList.png)
+
+#### literalComponent ####
+![Literal Component](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/literalComponent.png)
+
+#### builtinOrReferential ####
+![Built-in Or Referential Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/builtinOrReferential.png)
+
+#### variadicProtoLiteral ####
+![Variadic Proto Literal](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicProtoLiteral.png)
 
 #### reqValueCount ####
 ![Required Value Count](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/reqValueCount.png)
@@ -438,8 +450,8 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 #### wholeNumber ####
 ![Whole Number](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/wholeNumber.png)
 
-#### builtinOrReferential ####
-![Built-in Or Referential](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/builtinOrReferential.png)
+#### variadicLiteralDescriptor ####
+![Variadic Literal Descriptor](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicLiteralDescriptor.png)
 
 #### constraint ####
 ![Constraint](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constraint.png)
