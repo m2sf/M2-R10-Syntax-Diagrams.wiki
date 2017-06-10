@@ -276,14 +276,17 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 #### trackingRef ####
 ![Tracking Reference](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/trackingRef.png)
 
+#### issueId ####
+![Issue ID](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/issueId.png)
+
 #### taskToDo ####
 ![Task To Do](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/taskToDo.png)
 
 #### description ####
 ![Description](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/description.png)
 
-#### issueId, weight, estimatedHours ####
-![Issue ID/Weight/Estimated Hours](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/estimatedHours.png)
+#### weight, estimatedHours ####
+![Weight/Estimated Hours](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/estimatedHours.png)
 
 #### memMgtOperation ####
 ![Memory Management Operation](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/memMgtOperation.png)
