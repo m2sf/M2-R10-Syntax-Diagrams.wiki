@@ -411,6 +411,14 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 #### simpleTerm ####
 ![Simple Term](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/simpleTerm.png)
 
+#### simpleTerm (experimental) ####
+![Simple Term](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/simpleTerm2.png)
+<br>&nbsp;<sup>**&bigtriangleup; Experimental syntax**</sup>
+
+#### expOp (experimental) ####
+![Exponentiation Operator](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/expOp.png)
+<br>&nbsp;<sup>**&bigtriangleup; Experimental syntax**</sup>
+
 #### factor ####
 ![Factor](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/factor.png)
 
