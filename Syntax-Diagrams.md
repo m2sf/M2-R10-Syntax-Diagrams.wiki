@@ -78,8 +78,14 @@
 #### range ####
 ![Range](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/range.png)
 
+#### lowerBound ####
+![Lower Bound](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/lowerBound.png)
+
 #### greaterThan ####
 ![Greater Than](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/greaterThan.png)
+
+#### upperBound ####
+![Upper Bound](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/upperBound.png)
 
 #### lessThan ####
 ![Less Than](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/lessThan.png)
@@ -332,6 +338,12 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 
 #### iterableExpr ####
 ![Iterable Expr](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/iterableExpr.png)
+
+#### ordinalRange ####
+![Ordinal Range](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ordinalRange.png)
+
+#### firstValue, lastValue ####
+![First Value/Last Value](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/firstValue.png)
 
 #### ordinalType ####
 ![Ordinal Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ordinalType.png)
