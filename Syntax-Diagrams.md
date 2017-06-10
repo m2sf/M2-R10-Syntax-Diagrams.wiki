@@ -438,8 +438,8 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 #### literalComponent ####
 ![Literal Component](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/literalComponent.png)
 
-#### builtinOrReferential ####
-![Built-in Or Referential Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/builtinOrReferential.png)
+#### builtinOrReferentialIdent ####
+![Built-in Or Referential Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/builtinOrReferentialIdent.png)
 
 #### variadicProtoLiteral ####
 ![Variadic Proto Literal](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicProtoLiteral.png)
