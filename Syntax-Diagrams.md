@@ -520,15 +520,6 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 #### constRequirement ####
 ![Constant Requirement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constRequirement.png)
 
-#### simpleConstRequirement ####
-![Simple Constant Requirement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/simpleConstRequirement.png)
-
-#### typeRequirement ####
-![Type Requirement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/typeRequirement.png)
-
-#### builtinTypeIdent ####
-![Built-in Type Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/builtinTypeIdent.png)
-
 #### propertyToBindTo ####
 ![Property To Bind To](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/propertyToBindTo.png)
 
@@ -540,6 +531,15 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 
 #### scalarProperty ####
 ![Scalar Property](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/scalarProperty.png)
+
+#### simpleConstRequirement ####
+![Simple Constant Requirement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/simpleConstRequirement.png)
+
+#### builtinTypeIdent ####
+![Built-in Type Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/builtinTypeIdent.png)
+
+#### typeRequirement ####
+![Type Requirement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/typeRequirement.png)
 
 #### procedureRequirement ####
 ![Procedure Requirement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/procedureRequirement.png)
