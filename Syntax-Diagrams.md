@@ -493,6 +493,9 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 #### constraintTerm ####
 ![Constraint Term](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constraintTerm.png)
 
+#### classificationOrFlagIdent ####
+![classification Or Flag Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/classificationOrFlagIdent.png)
+
 #### bindableEntityOrProperty ####
 ![Bindable Entity Or Property](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/bindableEntityOrProperty.png)
 
@@ -504,9 +507,6 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 
 #### termList ####
 ![Term List](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/termList.png)
-
-#### classificationOrFlagIdent ####
-![classification Or Flag Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/classificationOrFlagIdent.png)
 
 #### requirement ####
 ![Requirement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/requirement.png)
