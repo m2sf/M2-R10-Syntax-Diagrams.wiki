@@ -1,7 +1,9 @@
-### Non-Terminals ###
+## Non-Terminals ##
 
 #### compilationUnit ####
 ![Compilation Unit](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/compilationUnit.png)
+
+### Definition Module Syntax ###
 
 #### definitionModule ####
 ![Definition Module](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/definitionModule.png)
@@ -216,6 +218,8 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 #### argcRef, fmtStrRef ####
 ![Argument Counter Reference](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/argcRef.png)
 
+### Implementation and Program Module Syntax ###
+
 #### implOrPrgmModule ####
 ![Implementation Module](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/implOrPrgmModule.png)
 
@@ -417,6 +421,8 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 #### runtimeExpression ####
 ![Runtime Expression](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/runtimeExpression.png)
 
+### Blueprint Syntax ###
+
 #### blueprint ####
 ![Blueprint](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/blueprint.png)
 
@@ -558,7 +564,7 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 #### bindingDifferentiator3 ####
 ![Binding Differentiator 3](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/bindingDifferentiator3.png)
 
-### Terminals ###
+## Terminals ##
 
 #### StdIdent ####
 ![Standard Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/StdIdent.png)
@@ -634,7 +640,7 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 #### ChevronText ####
 ![Chevron Text](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ChevronText.png)
 
-### Pragmas ###
+## Pragmas ##
 
 #### pragma ####
 ![Pragma](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/pragma.png)
