@@ -675,3 +675,12 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 
 #### EndOfLine ####
 ![End Of Line Marker](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/EndOfLine.png)
+
+### Recommended Debugging Aid ###
+*Not part of the language specification*
+
+#### DisabledCodeSection ####
+![Disabled Code Section](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/DisabledCodeSection.png)
+
+#### AnyPrintable ####
+![Any Printable Character](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/AnyPrintable.png)
