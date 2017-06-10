@@ -162,8 +162,11 @@
 #### variadicFormalType ####
 ![Variadic Formal Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicFormalType.png)
 
-#### componentType ####
-![Component Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/componentType.png)
+#### variadicTypeDescriptor ####
+![Variadic Type Descriptor](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicTypeDescriptor.png)
+
+#### variadicTypeComponent ####
+![Variadic Type Component](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicTypeComponent.png)
 
 #### procedureHeader ####
 ![Procedure Header](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/procedureHeader.png)
