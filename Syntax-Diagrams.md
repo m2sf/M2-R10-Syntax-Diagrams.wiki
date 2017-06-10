@@ -279,6 +279,9 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 #### issueId ####
 ![Issue ID](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/issueId.png)
 
+#### wholeNumber ####
+![Whole Number](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/wholeNumber.png)
+
 #### taskToDo ####
 ![Task To Do](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/taskToDo.png)
 
@@ -455,9 +458,6 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 
 #### reqValueCount ####
 ![Required Value Count](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/reqValueCount.png)
-
-#### wholeNumber ####
-![Whole Number](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/wholeNumber.png)
 
 #### variadicLiteralDescriptor ####
 ![Variadic Literal Descriptor](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicLiteralDescriptor.png)
