@@ -63,11 +63,11 @@
 #### aliasType ####
 ![Alias Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/aliasType.png)
 
-#### derivedType ####
-![Derived Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/derivedType.png)
-
 #### typeIdent ####
 ![Type Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/typeIdent.png)
+
+#### derivedType ####
+![Derived Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/derivedType.png)
 
 #### immutableType ####
 ![Immutable Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/immutableType.png)
