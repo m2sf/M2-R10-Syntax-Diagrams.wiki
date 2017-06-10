@@ -267,6 +267,9 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 #### varOrFieldDeclaration ####
 ![Variable Or Field Declaration](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/varOrFieldDeclaration.png)
 
+#### anonType ####
+![Anononymous Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/anonType.png)
+
 #### statementSequence ####
 ![Statement Sequence](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/statementSequence.png)
 
