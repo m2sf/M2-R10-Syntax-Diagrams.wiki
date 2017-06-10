@@ -22,10 +22,7 @@
 ![Re-Export Tag](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/reExport.png)
 
 #### libGenDirective ####
-![Library Generation Directive](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libGenDirective.png)
-
-#### substitution ####
-![Substitution](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/substitution.png)
+![Library Generation Directive](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libGenDirective2.png)
 
 #### libIdent, template, placeholder ####
 ![Library Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libIdent.png)
