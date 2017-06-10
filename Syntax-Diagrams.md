@@ -1,5 +1,7 @@
 ## Non-Terminals ##
 
+### Start Symbol ###
+
 #### compilationUnit ####
 ![Compilation Unit](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/compilationUnit.png)
 
