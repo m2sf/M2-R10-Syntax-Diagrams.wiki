@@ -307,7 +307,7 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 ![Boolean Expression](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/boolExpression.png)
 
 #### caseStatement ####
-![CASE Statement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/caseStatement.png)
+![CASE Statement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/caseStatement2.png)
 
 #### case ####
 ![Case](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/case.png)
