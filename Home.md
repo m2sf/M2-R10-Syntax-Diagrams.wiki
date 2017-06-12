@@ -1,6 +1,6 @@
 ### Contents ###
 
-This repository contains syntax diagrams for the _**full**_ Modula-2 R10 specification.
+This repository contains syntax diagrams for the _**full**_ Modula-2 2010 specification.
 
 For the syntax diagrams of the Modula-2 R10 Bootstrap Kernel _**subset**_ see
 
