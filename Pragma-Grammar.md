@@ -86,6 +86,7 @@
 
 #### ffiPragma ####
 ![FFI Pragma](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ffiPragma.png)
+<br>&nbsp;<sup>**&bigtriangleup; Availability of individual FFIs is implementation dependent**</sup>
 
 #### ffidentPragma ####
 ![Foreign Function Identifier Mapping Pragma](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ffidentPragma.png)
