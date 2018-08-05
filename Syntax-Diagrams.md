@@ -16,6 +16,9 @@
 #### blueprintToObey ####
 ![Blueprint To Obey](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/blueprintToObey.png)
 
+#### imports ####
+![Imports](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/imports.png)
+
 #### import ####
 ![Import](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/import.png)
 
@@ -27,6 +30,9 @@
 
 #### reExport ####
 ![Re-Export Tag](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/reExport.png)
+
+#### libGeneration ####
+![Library Generation](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libGeneration.png)
 
 #### libGenDirective ####
 ![Library Generation Directive](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libGenDirective2.png)
