@@ -61,6 +61,9 @@
 #### definition ####
 ![Definition](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/definition.png)
 
+#### condDefinition ####
+![Conditional Definition](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/condDefinition.png)
+
 #### constDefinition ####
 ![Constant Definition](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constDefinition.png)
 
