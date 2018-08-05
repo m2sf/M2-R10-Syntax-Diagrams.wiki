@@ -43,6 +43,9 @@
 #### replacement ####
 ![Replacement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/replacement.png)
 
+#### condLibGenDirective ####
+![Conditional Library Generation Directive](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/condLibGenDirective.png)
+
 #### ident ####
 ![Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ident.png)
 
