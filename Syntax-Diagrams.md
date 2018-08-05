@@ -55,6 +55,9 @@
 #### identList ####
 ![Identifier List](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/identList.png)
 
+#### definitions ####
+![Definitions](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/definitions.png)
+
 #### definition ####
 ![Definition](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/definition.png)
 
