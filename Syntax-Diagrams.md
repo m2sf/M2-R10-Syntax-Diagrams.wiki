@@ -35,10 +35,13 @@
 ![Library Generation](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libGeneration.png)
 
 #### libGenDirective ####
-![Library Generation Directive](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libGenDirective2.png)
+![Library Generation Directive](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libGenDirective3.png)
 
 #### template, placeholder ####
 ![Library Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libIdent.png)
+
+#### substitution ####
+![Substitution](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/substitution.png)
 
 #### replacement ####
 ![Replacement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/replacement.png)
