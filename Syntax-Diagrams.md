@@ -169,9 +169,6 @@ see [Conditional Compilation Syntax](https://github.com/m2sf/M2-R10-Syntax-Diagr
 #### castingFormalType ####
 ![Casting Formal Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/castingFormalType.png)
 
-#### addressTypeIdent ####
-![Address Type Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/addressTypeIdent.png)
-
 #### attributedFormalType ####
 ![Attributed Formal Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/attributedFormalType.png)
 
