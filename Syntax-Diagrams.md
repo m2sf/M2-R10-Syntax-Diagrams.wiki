@@ -44,7 +44,7 @@
 ![Replacement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/replacement.png)
 
 #### condLibGenDirective ####
-see [Conditional Compilation Syntax](https://github.com/m2sf/M2-R10-Syntax-Diagrams/wiki/Syntax-Diagrams#ConditionalCompilationSyntax)
+see [Conditional Compilation Syntax](https://github.com/m2sf/M2-R10-Syntax-Diagrams/wiki/Syntax-Diagrams#conditional-compilation-syntax)
 
 #### ident ####
 ![Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ident.png)
@@ -62,7 +62,7 @@ see [Conditional Compilation Syntax](https://github.com/m2sf/M2-R10-Syntax-Diagr
 ![Definition](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/definition.png)
 
 #### condDefinition ####
-see [Conditional Compilation Syntax](https://github.com/m2sf/M2-R10-Syntax-Diagrams/wiki/Syntax-Diagrams#ConditionalCompilationSyntax)
+see [Conditional Compilation Syntax](https://github.com/m2sf/M2-R10-Syntax-Diagrams/wiki/Syntax-Diagrams#conditional-compilation-syntax)
 
 #### constDefinition ####
 ![Constant Definition](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constDefinition.png)
@@ -259,7 +259,7 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 ![Declaration](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/declaration.png)
 
 #### condDeclaration ####
-see [Conditional Compilation Syntax](https://github.com/m2sf/M2-R10-Syntax-Diagrams/wiki/Syntax-Diagrams#ConditionalCompilationSyntax)
+see [Conditional Compilation Syntax](https://github.com/m2sf/M2-R10-Syntax-Diagrams/wiki/Syntax-Diagrams#conditional-compilation-syntax)
 
 #### aliasDeclaration ####
 ![Alias Declaration](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/aliasDeclaration.png)
