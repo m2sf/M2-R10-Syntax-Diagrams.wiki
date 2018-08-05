@@ -252,8 +252,14 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 #### block ####
 ![Block](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/block.png)
 
+#### declarations ####
+![Declarations](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/declarations.png)
+
 #### declaration ####
 ![Declaration](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/declaration.png)
+
+#### condDeclaration ####
+![Conditional Declaration](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/condDeclaration.png)
 
 #### aliasDeclaration ####
 ![Alias Declaration](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/aliasDeclaration.png)
@@ -293,6 +299,9 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 
 #### statementSequence ####
 ![Statement Sequence](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/statementSequence.png)
+
+#### condStatementSeq ####
+![Conditional Statement Sequence](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/condStatementSeq.png)
 
 #### statement ####
 ![Statement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/statement.png)
