@@ -95,4 +95,4 @@
 ![Implementation Prefix](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/implPrefix.png)
 
 #### inPragmaExpr ####
-![In-Pragma Expression](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/inPragmaExpr.png
+![In-Pragma Expression](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/inPragmaExpr.png]
