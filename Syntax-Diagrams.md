@@ -243,11 +243,23 @@ enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
 
 ### Implementation and Program Module Syntax ###
 
-#### implOrPrgmModule ####
-![Implementation Module](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/implOrPrgmModule.png)
+#### implementationModule ####
+![Implementation Module](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/implementationModule.png)
+
+#### privateImports ####
+![Private Imports](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/privateImports.png)
 
 #### privateImport ####
 ![Private Import](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/privateImport.png)
+
+#### initBlock ####
+![Module Initialisation Block](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/initBlock.png)
+
+#### programModule ####
+![Program Module](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/programModule.png)
+
+#### libProcurement ####
+![Library Procurement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libProcurement.png)
 
 #### block ####
 ![Block](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/block.png)
