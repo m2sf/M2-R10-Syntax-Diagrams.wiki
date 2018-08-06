@@ -319,25 +319,7 @@ see [Conditional Compilation Syntax](https://github.com/m2sf/M2-R10-Syntax-Diagr
 ![Empty Statement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/emptyStatement.png)
 
 #### toDoList ####
-![TO DO List](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/toDoList.png)
-
-#### trackingRef ####
-![Tracking Reference](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/trackingRef.png)
-
-#### issueId ####
-![Issue ID](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/issueId.png)
-
-#### wholeNumber ####
-![Whole Number](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/wholeNumber.png)
-
-#### taskToDo ####
-![Task To Do](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/taskToDo.png)
-
-#### description ####
-![Description](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/description.png)
-
-#### weight, estimatedHours ####
-![Weight/Estimated Hours](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/estimatedHours.png)
+see [To Do List Syntax](https://github.com/m2sf/M2-R10-Syntax-Diagrams/wiki/Syntax-Diagrams#to-do-list-syntax)
 
 #### memMgtOperation ####
 ![Memory Management Operation](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/memMgtOperation.png)
@@ -472,6 +454,29 @@ see [Conditional Compilation Syntax](https://github.com/m2sf/M2-R10-Syntax-Diagr
 
 #### runtimeExpression ####
 ![Runtime Expression](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/runtimeExpression.png)
+
+### To Do List Syntax ###
+
+#### toDoList ####
+![TO DO List](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/toDoList.png)
+
+#### trackingRef ####
+![Tracking Reference](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/trackingRef.png)
+
+#### issueId ####
+![Issue ID](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/issueId.png)
+
+#### wholeNumber ####
+![Whole Number](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/wholeNumber.png)
+
+#### taskToDo ####
+![Task To Do](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/taskToDo.png)
+
+#### description ####
+![Description](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/description.png)
+
+#### weight, estimatedHours ####
+![Weight/Estimated Hours](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/estimatedHours.png)
 
 ### Conditional Compilation Syntax ###
 
