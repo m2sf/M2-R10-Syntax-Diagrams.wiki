@@ -27,9 +27,6 @@
 #### pragmaSymbol ####
 ![Pragma Symbol](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/PragmaSymbol.png)
 
-#### condCompPragma ####
-![Conditional Compilation Pragma](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/condCompPragma.png)
-
 #### procDeclAttrPragma ####
 ![Procedure Declaration Attribute Pragma](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/procDeclAttrPragma.png)
 
@@ -98,28 +95,4 @@
 ![Implementation Prefix](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/implPrefix.png)
 
 #### inPragmaExpr ####
-![In-Pragma Expression](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/inPragmaExpr.png)
-
-#### inPragmaOperL1 ####
-![In-Pragma Level-1 Operator](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/inPragmaOperL1.png)
-
-#### inPragmaSimpleExpr ####
-![In-Pragma Simple Expression](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/inPragmaSimpleExpr.png)
-
-#### inPragmaOperL2 ####
-![In-Pragma Level-2 Operator](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/inPragmaOperL2.png)
-
-#### inPragmaTerm ####
-![In-Pragma Term](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/inPragmaTerm.png)
-
-#### inPragmaOperL3 ####
-![In-Pragma Level-3 Operator](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/inPragmaOperL3.png)
-
-#### inPragmaSimpleTerm ####
-![In-Pragma Expression](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/inPragmaSimpleTerm.png)
-
-#### inPragmaFactor ####
-![In-Pragma Factor](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/inPragmaFactor.png)
-
-#### inPragmaCtFunctionCall ####
-![In-Pragma Compile-time Function Call](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/inPragmaCtFunctionCall.png)
+![In-Pragma Expression](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/inPragmaExpr.png
