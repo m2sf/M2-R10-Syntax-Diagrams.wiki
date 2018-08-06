@@ -294,8 +294,11 @@ see [Conditional Compilation Syntax](https://github.com/m2sf/M2-R10-Syntax-Diagr
 #### typeDeclaration ####
 ![Type Declaration](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/typeDeclaration.png)
 
-#### indeterminateType ####
-![Indeterminate Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/indeterminateType.png)
+#### privatePointerType ####
+![Private Pointer Type Declaration](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/privatePointerType.png)
+
+#### indeterminateTarget ####
+![Indeterminate Target Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/indeterminateTarget.png)
 
 #### indeterminateField ####
 ![Indeterminate Field](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/indeterminateField.png)
